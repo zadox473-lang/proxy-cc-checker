@@ -1,6 +1,0 @@
-telethon
-aiohttp
-aiofiles
-uvloop
-motor
-pymongo
